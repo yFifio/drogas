@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Projeto Comunitário</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container">
+        <a href="index.html" class="logo">Apoio e Recomeço</a>
+        <nav>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="prevencao.html">Previna-se</a></li>
+            <li><a href="encontre-ajuda.html">Encontre Ajuda</a></li>
+            <li>
+              <a href="login.html" class="btn-login active">Login / Entrar</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main-login">
+      <section class="login-section section-padding">
+        <div class="container">
+          <h2 class="section-title">Faça Login</h2>
+          <form class="login-form">
+            <div class="form-group">
+              <label for="email">Email ou Usuário</label>
+              <input
+                type="text"
+                id="email"
+                name="email"
+                placeholder="Seu email ou usuário"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="password">Senha</label>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Sua senha"
+                required
+              />
+            </div>
+            <button type="submit" class="btn-primary">Entrar</button>
+            <p class="form-links">
+              <a href="#">Esqueceu a senha?</a>
+              <span> | </span>
+              <a href="#">Criar conta</a>
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 Projeto Comunitário. Todos os direitos reservados.</p>
+        <p>Este é um projeto fictício para fins de desenvolvimento.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Encontre Ajuda - Projeto Comunitário</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container">
+        <a href="index.html" class="logo">Apoio e Recomeço</a>
+        <nav>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="prevencao.html">Previna-se</a></li>
+            <li>
+              <a href="encontre-ajuda.html">Encontre Ajuda</a>
+            </li>
+            <li><a href="login.html" class="btn-login">Login / Entrar</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main-ajuda">
+      <section class="hero hero-ajuda">
+        <div class="container">
+          <h1>Ache o apoio certo para você</h1>
+          <p>Encontre recursos e suporte para superar desafios.</p>
+          <div class="hero-buttons">
+            <a href="#recursos" class="btn-primary">Ver Recursos</a>
+            <a href="#busca" class="btn-secondary">Busca Avançada</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="recursos" class="section-padding">
+        <div class="container">
+          <h2 class="section-title">Recursos Disponíveis</h2>
+          <p class="section-subtitle">
+            Navegue pelas opções abaixo para encontrar o tipo de ajuda que você
+            precisa.
+          </p>
+
+          <div class="recursos-grid">
+            <div class="recurso-card">
+              <img src="img/psi.png" alt="Psicólogos Online" />
+              <div class="recurso-card-content">
+                <h3>Psicólogos Online</h3>
+                <p>
+                  Conecte-se com profissionais qualificados para apoio
+                  psicológico.
+                </p>
+                <a href="#busca" class="btn-recurso">Encontrar Psicólogo</a>
+              </div>
+            </div>
+            <div class="recurso-card">
+              <img src="img/apoio.png" alt="Grupos de Apoio" />
+              <div class="recurso-card-content">
+                <h3>Grupos de Apoio</h3>
+                <p>
+                  Participe de grupos com pessoas que compartilham experiências
+                  similares.
+                </p>
+                <a href="#busca" class="btn-recurso">Participar</a>
+              </div>
+            </div>
+            <div class="recurso-card">
+              <img src="img/clinica.png" alt="Clínicas de Reabilitação" />
+              <div class="recurso-card-content">
+                <h3>Clínicas de Reabilitação</h3>
+                <p>
+                  Descubra clínicas especializadas em tratamento de
+                  dependências.
+                </p>
+                <a href="#busca" class="btn-recurso">Ver Clínicas</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="busca" class="section-padding section-bg">
+        <div class="container">
+          <h2 class="section-title">Busca Personalizada</h2>
+          <p class="section-subtitle">
+            Encontre ajuda específica filtrando por tipo de recurso e
+            localização.
+          </p>
+          <form class="busca-form">
+            <input type="text" placeholder="Cidade ou recurso" />
+            <select>
+              <option value="">Todos os tipos</option>
+              <option value="psicologo">Psicólogo</option>
+              <option value="grupo">Grupo de Apoio</option>
+              <option value="clinica">Clínica</option>
+            </select>
+            <button type="submit" class="btn-primary">Buscar</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="emergencia" class="section-padding">
+        <div class="container">
+          <h2 class="section-title">Precisa de Ajuda Imediata?</h2>
+          <p>
+            Se você ou alguém que você conhece está em crise, entre em contato
+            com estes serviços.
+          </p>
+          <div class="emergencia-grid">
+            <div class="emergencia-card">
+              <h3>CVV - Centro de Valorização da Vida</h3>
+              <p>Apoio emocional e prevenção do suicídio.</p>
+              <a href="tel:188" class="btn-emergencia">Ligar 188</a>
+            </div>
+            <div class="emergencia-card">
+              <h3>SAMU - Serviço de Atendimento Móvel de Urgência</h3>
+              <p>Emergências médicas.</p>
+              <a href="tel:192" class="btn-emergencia">Ligar 192</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 Projeto Comunitário. Todos os direitos reservados.</p>
+        <p>Este é um projeto fictício para fins de desenvolvimento.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
